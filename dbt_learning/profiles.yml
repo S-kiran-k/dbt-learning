@@ -1,0 +1,13 @@
+dbt_learning:
+  outputs:
+    dev:
+      account: pybcame-xh07586
+      database: dbt_learning
+      password: Kiransrini@2003
+      role: accountadmin
+      schema: default
+      threads: 1
+      type: snowflake
+      user: 'HYPERFOX'
+      warehouse: DBT_LEARNING
+  target: dev
