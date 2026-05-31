@@ -1,6 +1,7 @@
 {{
     config (
-        materialized = 'view'
+        materialized = 'view',
+        schema='marketing'
     )
 }}
 SELECT * FROM {{source('source','fact_sales')}}
